@@ -19,4 +19,4 @@ Python · SQL · PostgreSQL · Git · GitHub Actions · TensorFlow (learning) ·
 - **Concert Watcher** – weekly GitHub Actions job that checks the Ticketmaster API for concerts by my favorite bands in Sweden
 
 ## 📫 Contact
-[LinkedIn](www.linkedin.com/in/anna-l-194a4537b)
+[LinkedIn](https://www.linkedin.com/in/anna-l-194a4537b)
